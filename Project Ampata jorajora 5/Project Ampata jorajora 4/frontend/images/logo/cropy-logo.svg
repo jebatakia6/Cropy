@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+  <rect x="10" y="10" width="60" height="60" rx="16" fill="url(#grad1)" />
+  <path d="M40 24 C40 24 30 35 30 45 C30 51 34.5 55 40 55 C45.5 55 50 51 50 45 C50 35 40 24 40 24 Z" fill="#ffffff" opacity="0.95"/>
+  <circle cx="40" cy="42" r="4" fill="#059669"/>
+  <text x="85" y="52" font-family="'Segoe UI', Inter, -apple-system, sans-serif" font-size="34" font-weight="800" fill="#065f46" letter-spacing="-0.5">Cropy</text>
+  <circle cx="185" cy="48" r="4.5" fill="#10b981"/>
+</svg>

@@ -1,0 +1,18 @@
+# Python dependencies for IoT Smart Soil Analysis System
+# Install with: pip install -r requirements.txt
+
+flask==3.0.3
+flask-cors==4.0.1
+requests==2.32.3
+python-dotenv==1.0.1
+
+# Production WSGI server & PostgreSQL driver
+gunicorn>=22.0
+psycopg2-binary>=2.9.9
+
+# Needed for the Live Soil Test PDF report (the rest of the app works without it)
+reportlab>=4.2
+# Optional: use a real soil probe on a serial / Bluetooth COM port
+pyserial>=3.5
+# Optional: Google Gemini advisory (otherwise the dataset-match advisory is used)
+google-genai>=1.0

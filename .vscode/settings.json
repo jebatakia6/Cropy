@@ -1,0 +1,25 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/venv_mac/bin/python",
+  "python.terminal.activateEnvironment": true,
+  "liveServer.settings.root": "/Project Ampata jorajora 5/Project Ampata jorajora 4/frontend",
+  "liveServer.settings.port": 8080,
+  "liveServer.settings.donotShowInfoMsg": true,
+  "liveServer.settings.ignoreFiles": [
+    ".vscode/**",
+    "**/backend/**",
+    "venv/**",
+    "venv_mac/**",
+    "**/*.db*",
+    "**/*.sqlite*",
+    "**/*.pyc",
+    "**/__pycache__/**",
+    "**/*.log",
+    "**/datasets/**",
+    "**/reports/**",
+    "**/scratch/**"
+  ],
+  "files.exclude": {
+    "**/__pycache__": true,
+    "**/*.pyc": true
+  }
+}

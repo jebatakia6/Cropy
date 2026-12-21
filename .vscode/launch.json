@@ -1,0 +1,29 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run Full Cropy Project (run.py)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/run.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "python": "${workspaceFolder}/venv_mac/bin/python",
+      "windows": {
+        "python": "${workspaceFolder}/venv/Scripts/python.exe"
+      }
+    },
+    {
+      "name": "Run Backend Only (app.py)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/app.py",
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "python": "${workspaceFolder}/venv_mac/bin/python",
+      "windows": {
+        "python": "${workspaceFolder}/venv/Scripts/python.exe"
+      }
+    }
+  ]
+}

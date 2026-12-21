@@ -1,0 +1,42 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Run Full Cropy Project",
+      "type": "shell",
+      "command": "\"${workspaceFolder}/venv_mac/bin/python\" run.py",
+      "windows": {
+        "command": "\"${workspaceFolder}/venv/Scripts/python.exe\" run.py"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "isBackground": false,
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared"
+      }
+    },
+    {
+      "label": "Run Backend Only",
+      "type": "shell",
+      "command": "\"${workspaceFolder}/venv_mac/bin/python\" app.py",
+      "windows": {
+        "command": "\"${workspaceFolder}/venv/Scripts/python.exe\" app.py"
+      },
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": [],
+      "presentation": {
+        "reveal": "always",
+        "panel": "dedicated"
+      }
+    }
+  ]
+}

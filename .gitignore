@@ -1,0 +1,31 @@
+# Secrets & environment files (NEVER commit)
+.env
+*.env
+*.env.local
+!.env.example
+
+# Virtual environments
+venv/
+venv_mac/
+.venv/
+**/Presentation slide/Lib/
+**/Presentation slide/Scripts/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Local SQLite database & generated session artifacts
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+**/backend/datasets/session_*.csv
+**/backend/reports/*.pdf
+**/backend/reports/*.html
+
+# OS / IDE temp files
+.DS_Store
+Thumbs.db
+scratch/
